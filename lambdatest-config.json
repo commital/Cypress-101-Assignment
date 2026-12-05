@@ -1,7 +1,7 @@
 {
   "lambdatest_auth": {
-    "username": "<girardag>",
-    "access_key": "<uk2lFaY9H8ELPnTgeacoiYq4jlcSKj6miMiJkTE3e0PI68gzXR>"
+    "username": "girardag",
+    "access_key": "uk2lFaY9H8ELPnTgeacoiYq4jlcSKj6miMiJkTE3e0PI68gzXR"
   },
   "browsers": [
     {
