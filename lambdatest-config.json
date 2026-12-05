@@ -1,0 +1,26 @@
+{
+  "lambdatest_auth": {
+    "username": "girardag",
+    "access_key": "uk2lFaY9H8ELPnTgeacoiYq4jlcSKj6miMiJkTE3e0PI68gzXR"
+  },
+  "browsers": [
+    {
+      "browser": "Chrome",
+      "platform": "Windows 10",
+      "versions": ["latest"]
+    }
+  ],
+  "run_settings": {
+    "build_name": "Cypress 101 Assignment",
+    "parallels": 1,
+    "specs": "./cypress/e2e/**/*.cy.js",
+    "ignore_files": "",
+    "feature_file_suppport": false,
+    "network": false,
+    "headless": false,
+    "reporter_config_file": "",
+    "npm_dependencies": {
+      "cypress": "13.6.0"
+    }
+  }
+}
